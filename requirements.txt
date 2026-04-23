@@ -1,0 +1,2 @@
+pytelegrambotapi==4.28.0
+requests==2.32.3
